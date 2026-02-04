@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Todo list app with multi-user support" />
+    <title>Todo List</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="container header-content">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">✓</span>
+          <div>
+            <h1>Todo List</h1>
+            <p class="subtitle">Simple, secure, and fast</p>
+          </div>
+        </div>
+        <div class="session">
+          <span id="session-user" class="session-user" aria-live="polite">Not signed in</span>
+          <button id="logout-btn" class="btn btn-ghost" type="button" disabled>Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="grid" aria-label="User access and todo management">
+        <section id="auth-section" class="card" aria-labelledby="auth-title">
+          <h2 id="auth-title">Register or Login</h2>
+          <form id="auth-form" class="form" novalidate>
+            <input type="hidden" name="action" value="login" />
+            <p id="auth-msg" class="auth-message" role="status" aria-live="polite"></p>
+            <label>
+              Username
+              <input name="username" type="text" autocomplete="username" required minlength="3" />
+              <span class="hint">At least 3 characters.</span>
+            </label>
+            <label>
+              Password
+              <input name="password" type="password" autocomplete="current-password" required minlength="4" />
+              <span class="hint">At least 4 characters.</span>
+            </label>
+            <label id="confirm-password-field" class="is-hidden">
+              Re-enter Password
+              <input name="confirmPassword" type="password" autocomplete="new-password" minlength="4" />
+              <span class="hint">Must match your password.</span>
+            </label>
+            <div class="form-actions">
+              <button id="login-btn" class="btn btn-ghost" type="submit" name="action" value="login">Sign in</button>
+              <button id="register-btn" class="btn" type="submit" name="action" value="register">Create account</button>
+            </div>
+          </form>
+        </section>
+      </section>
+
+      <section id="todos-section" class="card" aria-labelledby="todos-title">
+        <div class="card-header">
+          <h2 id="todos-title">Your Todos</h2>
+          <button id="refresh-btn" class="btn btn-ghost" type="button" disabled>Refresh</button>
+        </div>
+
+        <form id="todo-form" class="form" novalidate>
+          <label>
+            Title
+            <input name="title" type="text" required />
+          </label>
+          <label>
+            Description
+            <textarea name="description" rows="3" required></textarea>
+          </label>
+          <label class="checkbox">
+            <input name="completed" type="checkbox" />
+            Mark as complete
+          </label>
+          <div class="form-actions">
+            <button id="save-btn" class="btn" type="submit" disabled>Save todo</button>
+            <button id="cancel-edit-btn" class="btn btn-ghost" type="button" disabled>Cancel</button>
+          </div>
+        </form>
+
+        <div class="list-header">
+          <span>Items</span>
+          <div class="filters" role="group" aria-label="Filter todos">
+            <button class="chip" data-filter="all" type="button">All</button>
+            <button class="chip" data-filter="active" type="button">Active</button>
+            <button class="chip" data-filter="completed" type="button">Completed</button>
+            <label class="sort-select">
+              <span class="visually-hidden">Sort todos</span>
+              <span class="sort-prefix" aria-hidden="true">Sort:</span>
+              <select id="sort-select" aria-label="Sort todos">
+                <option value="created">Created</option>
+                <option value="edited">Edited</option>
+                <option value="title">Title</option>
+                <option value="status">Status</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      </section>
+    </main>
+
+    <footer class="app-footer" role="contentinfo">
+      <div class="container">
+        <p>Coded by <a href="https://LeoLinkDev.Github.io/HTML5-Profile/" target="_blank" rel="noopener noreferrer">Leo Gurdian</a> using NodeJS, HTML, CSS, JavaScript. February 2026.<br>
+      </div>
+    </footer>
+
+    <div id="confetti-overlay" class="confetti-overlay" aria-hidden="true">
+      <div class="confetti-message" role="status" aria-live="polite">Congratulations!</div>
+      <div id="confetti-container" class="confetti-container"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
