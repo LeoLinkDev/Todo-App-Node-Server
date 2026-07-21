@@ -1,69 +1,14 @@
 {
   "users": {
-    "leo": {
-      "username": "leo",
-      "password": "123",
-      "token": "49645d1003c6ecf54f37fc0615b7239e1ea247da8d3020e8b18b65f993228d5c",
-      "id": 1,
-      "usernameKey": "leo"
-    },
-    "ava": {
-      "username": "ava",
-      "password": "098",
-      "token": "b023676c2045cf8be0ecd370816412e1d26f3e68245171fda23b87ce8bec8190",
-      "id": 2,
-      "usernameKey": "ava"
+    "copilot-smoke-test": {
+      "username": "copilot-smoke-test",
+      "usernameKey": "copilot-smoke-test",
+      "password": "pass1234",
+      "token": "90365b5a609864e04179b86a06e22a3f642a63be9ef98a9ad2378cb441df6ae6",
+      "id": 1
     }
   },
   "todos": {
-    "leo": [
-      {
-        "id": "092ca8e83c4a94fce1b0402659a026e3",
-        "title": "Item 0",
-        "description": "Test 0 text edit",
-        "completed": true,
-        "createdAt": "2026-02-04T09:51:43.362Z",
-        "editedAt": "2026-02-04T11:03:02.433Z",
-        "completedAt": "2026-02-04T10:11:40.614Z"
-      },
-      {
-        "id": "502e219e37ca16e2d3402aee4381b4af",
-        "title": "Item 1",
-        "description": "Test 1",
-        "completed": false,
-        "createdAt": "2026-02-04T09:52:05.520Z",
-        "editedAt": "2026-02-04T11:59:55.751Z",
-        "completedAt": null
-      },
-      {
-        "id": "8ee8096028e1cd8b3b9b80601df67284",
-        "title": "Item 3",
-        "description": "Test 3 - updated with edits",
-        "completed": true,
-        "createdAt": "2026-02-04T09:52:16.518Z",
-        "editedAt": "2026-02-04T11:59:56.585Z",
-        "completedAt": "2026-02-04T11:59:56.585Z"
-      },
-      {
-        "id": "8f9cacdbb8626d0b53339d61b2e7926a",
-        "title": "Item 4",
-        "description": "Test 4",
-        "completed": true,
-        "createdAt": "2026-02-04T10:17:20.717Z",
-        "editedAt": "2026-02-04T12:09:41.583Z",
-        "completedAt": "2026-02-04T12:09:41.583Z"
-      }
-    ],
-    "ava": [
-      {
-        "id": "04310f9c90bcc189ed1d047344bffb59",
-        "title": "Test 1",
-        "description": "Test 1",
-        "completed": false,
-        "createdAt": "2026-02-04T11:05:19.325Z",
-        "editedAt": null,
-        "completedAt": null
-      }
-    ]
+    "copilot-smoke-test": []
   }
 }
