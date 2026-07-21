@@ -63,7 +63,8 @@ flowchart TD
 ---
 
 ## Technologies Used
-- Node.js + Express
+- Node.js v26.4.0
+- Express.js v5.2.1
 - Vanilla JavaScript (client)
 - HTML5 + CSS3
 - LocalStorage + Cookies
