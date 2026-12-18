@@ -2,8 +2,14 @@
   "name": "assignment4",
   "version": "1.0.0",
   "main": "./api/backend.js",
+  "engines": {
+    "node": ">=26.15.1"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node api/backend.js",
+    "dev:client": "npx http-server client -p 8080 -a 127.0.0.1 -c-1",
+    "start": "npm run dev"
   },
   "author": "",
   "license": "ISC",
@@ -11,5 +17,8 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
   }
 }

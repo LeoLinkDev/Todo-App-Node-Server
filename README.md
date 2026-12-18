@@ -1,3 +1,10 @@
+---
+project: Todo-App-JS-Node
+author: Leo Gurdian
+created: Feb 4, 2026
+lastUpdated: Dec 17, 2026
+---
+
 # Todo App (Node + Vanilla JS)
 
 A lightweight, multi‑user todo web app with fast inline editing, sorting, and celebratory effects.
@@ -12,36 +19,34 @@ A lightweight, multi‑user todo web app with fast inline editing, sorting, and 
 - Per‑item confetti when marking a single item complete
 - Client‑side state cache with server reconciliation
 
-## Quick How‑To Guide
+## Quick Start
 
-### 1) Install dependencies
+### Prerequisites
+- Node.js v26.15.1+ (LTS)
+- npm v7+
+- Express.js v5.2.1
+
+### Installation & Run
+
 ```bash
+# Install dependencies
 npm install
+
+# Run both server and client
+npm run dev
+
+# Or run separately:
+npm run dev:server  # Backend on http://localhost:3000
+npm run dev:client  # Frontend on http://localhost:8080
 ```
 
-### 2) Start the backend API
-```bash
-cd api
-node backend.js
-```
-
-### 3) Start the client
-```bash
-cd client
-npx http-server -p 8080
-```
-
-### 4) Open the app
-Navigate to:
-```
-http://localhost:8080
-```
 
 ## Browser Compatibility
 - Chrome (latest)
 - Edge (latest)
 - Firefox (latest)
 - Safari (latest)
+- Opera (lastest)
 
 ## Site Map / Flow Graph
 ```mermaid
@@ -63,7 +68,7 @@ flowchart TD
 ---
 
 ## Technologies Used
-- Node.js v26.4.0
+- Node.js v26.15.1 (LTS)
 - Express.js v5.2.1
 - Vanilla JavaScript (client)
 - HTML5 + CSS3
