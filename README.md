@@ -5,7 +5,7 @@ created: Feb 4, 2026
 lastUpdated: Dec 17, 2026
 ---
 
-# Todo App (Node + Vanilla JS)
+# Todo-App-JS-Node (Node + Vanilla JS)
 
 A lightweight, multi‑user todo web app with fast inline editing, sorting, and celebratory effects.
 
