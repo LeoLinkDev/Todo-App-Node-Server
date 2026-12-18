@@ -1,5 +1,5 @@
 {
-  "name": "assignment4",
+  "name": "todo-app-js-node",
   "version": "1.0.0",
   "main": "./api/backend.js",
   "engines": {
@@ -16,7 +16,8 @@
   "description": "",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "node": ">=26.15.1"
   },
   "devDependencies": {
     "concurrently": "^10.1.0"
