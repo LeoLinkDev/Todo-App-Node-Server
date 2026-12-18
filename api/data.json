@@ -6,9 +6,72 @@
       "password": "pass1234",
       "token": "90365b5a609864e04179b86a06e22a3f642a63be9ef98a9ad2378cb441df6ae6",
       "id": 1
+    },
+    "leo": {
+      "username": "leo",
+      "usernameKey": "leo",
+      "password": "1234",
+      "token": "f1ece4862a25b08e9913fc38fe02f3affb09c17111573b7e8a21f9ae2ba14f3c",
+      "id": 2
     }
   },
   "todos": {
-    "copilot-smoke-test": []
+    "copilot-smoke-test": [],
+    "leo": [
+      {
+        "id": "efc08600a2d76b9d316dfc87efb926bb",
+        "title": "Test",
+        "description": "Firefox post",
+        "completed": true,
+        "createdAt": "2026-12-18T04:18:21.755Z",
+        "editedAt": "2026-12-18T04:38:13.741Z",
+        "completedAt": "2026-12-18T04:19:12.962Z"
+      },
+      {
+        "id": "2cc90a0f99db872f3c87a35129d7e612",
+        "title": "Test",
+        "description": "Edge post",
+        "completed": true,
+        "createdAt": "2026-12-18T04:18:49.351Z",
+        "editedAt": "2026-12-18T04:44:41.806Z",
+        "completedAt": "2026-12-18T04:44:41.806Z"
+      },
+      {
+        "id": "cba9866c94ad4f37c269721997b91cd3",
+        "title": "Test",
+        "description": "Safari post",
+        "completed": true,
+        "createdAt": "2026-12-18T04:37:47.433Z",
+        "editedAt": "2026-12-18T04:44:40.597Z",
+        "completedAt": "2026-12-18T04:44:40.597Z"
+      },
+      {
+        "id": "c96d9ab6daee7c06164606cdaa7740e8",
+        "title": "Test",
+        "description": "Opera test",
+        "completed": true,
+        "createdAt": "2026-12-18T04:43:26.992Z",
+        "editedAt": "2026-12-18T04:44:25.534Z",
+        "completedAt": "2026-12-18T04:44:25.534Z"
+      },
+      {
+        "id": "3cbab99c90211ff5c1dac5050bf6797a",
+        "title": "Test",
+        "description": "Chrome test",
+        "completed": true,
+        "createdAt": "2026-12-18T04:44:12.160Z",
+        "editedAt": null,
+        "completedAt": "2026-12-18T04:44:12.160Z"
+      },
+      {
+        "id": "db5357ca996d27e07d339553ab7ea895",
+        "title": "Test",
+        "description": "Safari test",
+        "completed": false,
+        "createdAt": "2026-12-18T04:52:21.465Z",
+        "editedAt": null,
+        "completedAt": null
+      }
+    ]
   }
 }
